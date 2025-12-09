@@ -15,7 +15,7 @@ Dummy payload:
 
 ````
 {
-    "Customer": "Aseef Ahmed",
+    "Customer": "Jidnyasa Dadmal",
     "OrderId": 1,
     "OrderDate": "2021-09-25T23:28:15",
     "OrderAmount": "200USD",
@@ -60,4 +60,5 @@ Run the following script to load test. Make sure replace the variable API_URI in
 
 ````
 ./scripts/load-test.sh
+
 ````
